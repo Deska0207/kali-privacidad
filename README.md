@@ -12,4 +12,4 @@
 
 2. **Compartición de datos:** K.A.L.I. no vende, alquila ni comparte datos personales con terceros con fines publicitarios.
 
-3. **Contacto:** Para cualquier duda o solicitud relacionada con la privacidad o eliminación de datos locales, escribe a: `marinaantonia212@gmail.com`
+3. **Contacto:** Para cualquier duda o solicitud relacionada con la privacidad o eliminación de datos locales, escribe a: `miguelangelmtzma@gmail.com`
